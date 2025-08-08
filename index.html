@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plano de Crescimento Estratégico | TI em Nuvem</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Heroicons para ícones -->
+    <script src="https://unpkg.com/heroicons@2.1.3/24/outline/index.js"></script>
+    <script>
+        // Configuração customizada do Tailwind
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'brand-primary': '#0052cc',
+                        'brand-secondary': '#0065ff',
+                        'brand-light': '#deebff',
+                        'brand-dark': '#0747a6',
+                        'text-main': '#172b4d',
+                        'text-light': '#5e6c84',
+                        'bg-main': '#f4f5f7',
+                        'card-bg': '#ffffff',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+        .card-shadow { box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1); }
+        .details-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease-in-out;
+        }
+        .details-content.open {
+            max-height: 1000px; /* Ajuste conforme necessário */
+        }
+        .rotate-180 { transform: rotate(180deg); }
+        .transition-transform { transition: transform 0.3s; }
+    </style>
+</head>
+<body class="bg-bg-main font-sans text-text-main">
+
+    <!-- Cabeçalho Principal -->
+    <header class="bg-card-bg shadow-md sticky top-0 z-10">
+        <div class="container mx-auto px-6 py-4">
+            <h1 class="text-3xl font-bold text-brand-primary">Painel de Crescimento Estratégico</h1>
+            <p class="text-text-light mt-1">Insights consolidados e plano de ação para sua empresa de TI em Nuvem.</p>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main class="container mx-auto px-6 py-8">
+        
+        <!-- Introdução -->
+        <div class="bg-brand-light border-l-4 border-brand-primary text-brand-dark p-6 rounded-r-lg mb-12">
+            <p class="font-semibold">"Da Estratégia à Execução: Alavancando o Crescimento com Cultura, Processos e Dados."</p>
+            <p class="mt-2 text-sm">Este painel transforma suas anotações em um plano de ação visual. O foco é construir uma "fábrica de receita" previsível, alinhando Marketing, Vendas e Produto em uma única direção, com base em uma cultura forte, processos eficientes e uma gestão obcecada por dados.</p>
+        </div>
+
+        <!-- Grid com os Pilares Estratégicos -->
+        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-8">
+
+            <!-- Pilar 1: Planejamento Estratégico -->
+            <div class="bg-card-bg rounded-lg p-6 card-shadow">
+                <div class="flex items-center mb-4">
+                    <div class="p-3 rounded-full bg-brand-light mr-4">
+                        <svg class="w-6 h-6 text-brand-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+                    </div>
+                    <h2 class="text-xl font-bold text-text-main">1. Planejamento e Execução</h2>
+                </div>
+                <div class="space-y-4">
+                    <button onclick="toggleDetails(this)" class="w-full text-left font-semibold text-brand-primary flex justify-between items-center">
+                        <span>Ver Detalhes</span>
+                        <svg class="w-5 h-5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="details-content">
+                        <h4 class="font-semibold text-text-main mt-4">Metodologia OKR</h4>
+                        <ul class="list-disc list-inside text-text-light text-sm mt-2 space-y-1">
+                            <li><strong>Objetivo (O):</strong> Qualitativo e inspirador. Ex: "Ser a maior empresa de TI do Brasil".</li>
+                            <li><strong>Resultados-Chave (KR):</strong> Quantitativos e mensuráveis. Ex: "Aumentar a receita em 20%".</li>
+                        </ul>
+                        <h4 class="font-semibold text-text-main mt-4">Rituais de Execução (Os 3 R's)</h4>
+                        <ul class="list-disc list-inside text-text-light text-sm mt-2 space-y-1">
+                            <li><strong>Dailys:</strong> Alinhamento rápido do time comercial.</li>
+                            <li><strong>Weeklys:</strong> Revisão de metas e dificuldades da semana.</li>
+                            <li><strong>Monthlys:</strong> Análise de resultados, destacando melhores performances.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pilar 2: Máquina de Receita -->
+            <div class="bg-card-bg rounded-lg p-6 card-shadow">
+                <div class="flex items-center mb-4">
+                    <div class="p-3 rounded-full bg-brand-light mr-4">
+                        <svg class="w-6 h-6 text-brand-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    </div>
+                    <h2 class="text-xl font-bold text-text-main">2. Máquina de Receita</h2>
+                </div>
+                <div class="space-y-4">
+                     <button onclick="toggleDetails(this)" class="w-full text-left font-semibold text-brand-primary flex justify-between items-center">
+                        <span>Ver Detalhes</span>
+                        <svg class="w-5 h-5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="details-content">
+                        <h4 class="font-semibold text-text-main mt-4">Arquitetura de Receita</h4>
+                        <ul class="list-disc list-inside text-text-light text-sm mt-2 space-y-1">
+                            <li><strong>Aquisição:</strong> Capacidade de adquirir novos clientes (CAC).</li>
+                            <li><strong>Retenção:</strong> Capacidade de reter clientes e reduzir Churn.</li>
+                            <li><strong>Expansão:</strong> Capacidade de aumentar o valor do cliente (LTV) com upsell/cross-sell.</li>
+                        </ul>
+                        <h4 class="font-semibold text-text-main mt-4">Métricas Chave</h4>
+                        <ul class="list-disc list-inside text-text-light text-sm mt-2 space-y-1">
+                             <li><strong>LTV/CAC:</strong> O motor do negócio. Um bom índice é > 3. Mostra a saúde da aquisição.</li>
+                             <li><strong>Precificação por ROI:</strong> O preço deve refletir o retorno que o cliente obtém, não apenas o custo.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pilar 3: Cultura Organizacional -->
+            <div class="bg-card-bg rounded-lg p-6 card-shadow">
+                <div class="flex items-center mb-4">
+                    <div class="p-3 rounded-full bg-brand-light mr-4">
+                        <svg class="w-6 h-6 text-brand-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                    </div>
+                    <h2 class="text-xl font-bold text-text-main">3. Cultura e Pessoas</h2>
+                </div>
+                <div class="space-y-4">
+                     <button onclick="toggleDetails(this)" class="w-full text-left font-semibold text-brand-primary flex justify-between items-center">
+                        <span>Ver Detalhes</span>
+                        <svg class="w-5 h-5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="details-content">
+                        <h4 class="font-semibold text-text-main mt-4">Níveis da Cultura</h4>
+                        <ul class="list-disc list-inside text-text-light text-sm mt-2 space-y-1">
+                            <li><strong>Visuais:</strong> O que é palpável (escritório, site).</li>
+                            <li><strong>Valores:</strong> O manual de conduta, o que é tolerado ou não.</li>
+                             <li><strong>Pressupostos:</strong> As crenças que guiam as ações.</li>
+                        </ul>
+                        <h4 class="font-semibold text-text-main mt-4">Gestão de Pessoas</h4>
+                        <ul class="list-disc list-inside text-text-light text-sm mt-2 space-y-1">
+                             <li><strong>Segurança Psicológica:</strong> Focar no processo, não na culpa.</li>
+                             <li><strong>Liderança pelo Exemplo:</strong> Líderes devem ser guardiões da cultura.</li>
+                             <li><strong>Contratar, Acompanhar, Desenvolver:</strong> O ciclo de gestão de talentos.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pilar 4: Plano de Ação Tático -->
+            <div class="bg-card-bg rounded-lg p-6 card-shadow">
+                <div class="flex items-center mb-4">
+                    <div class="p-3 rounded-full bg-brand-light mr-4">
+                        <svg class="w-6 h-6 text-brand-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path></svg>
+                    </div>
+                    <h2 class="text-xl font-bold text-text-main">4. Plano de Ação Tático</h2>
+                </div>
+                <div class="space-y-4">
+                     <button onclick="toggleDetails(this)" class="w-full text-left font-semibold text-brand-primary flex justify-between items-center">
+                        <span>Ver Detalhes</span>
+                        <svg class="w-5 h-5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="details-content">
+                        <h4 class="font-semibold text-text-main mt-4">Tarefas Imediatas</h4>
+                        <ul class="list-disc list-inside text-text-light text-sm mt-2 space-y-1">
+                            <li><strong>Consultoria:</strong> Falar com o consultor Lucas para elaborar proposta.</li>
+                            <li><strong>Produto (SAS):</strong> Felipe deve trazer o SAS com urgência.</li>
+                            <li><strong>Produto (IA):</strong> Pesquisar e desenvolver IA para B2B.</li>
+                            <li><strong>Concorrência:</strong> Entender o que concorrentes oferecem e como precificam.</li>
+                            <li><strong>Estruturação:</strong> Definir estruturas de Pós-venda, Proposta e SDR.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Conclusão -->
+        <div class="mt-12 bg-card-bg rounded-lg p-6 card-shadow">
+            <h2 class="text-xl font-bold text-text-main mb-4">Próximos Passos</h2>
+            <ol class="list-decimal list-inside text-text-light mt-2 space-y-2">
+                <li><strong>Reunião de Alinhamento Estratégico:</strong> Apresentar este painel consolidado para toda a liderança.</li>
+                <li><strong>Definição de Responsáveis:</strong> Atribuir "donos" para cada item do Plano de Ação Tático.</li>
+                <li><strong>Priorização de Ações (Matriz de Impacto x Esforço):</strong> Iniciar pelas ações de maior impacto e menor esforço para gerar tração e motivar a equipe.</li>
+            </ol>
+        </div>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="text-center py-6 mt-8">
+        <p class="text-sm text-text-light">Painel gerado com base nas anotações do evento de Marketing.</p>
+    </footer>
+
+    <script>
+        function toggleDetails(button) {
+            const content = button.nextElementSibling;
+            const icon = button.querySelector('svg');
+            
+            content.classList.toggle('open');
+            icon.classList.toggle('rotate-180');
+
+            if (content.classList.contains('open')) {
+                button.querySelector('span').textContent = 'Ocultar Detalhes';
+            } else {
+                button.querySelector('span').textContent = 'Ver Detalhes';
+            }
+        }
+    </script>
+
+</body>
+</html>
